@@ -1,0 +1,29 @@
+=5001 : The term '=5001' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:66
++ ... n 'C:\Users\LENOVO\Desktop\???????\MAHGRABY\backend'; ='5001'; node s ...
++                                                           ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=5001:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+    at listenInCluster (node:net:2005:12)
+    at Server.listen (node:net:2110:7)
+    at app.listen (C:\Users\LENOVO\Desktop\الجامعة\MAHGRABY\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (file:///C:/Users/LENOVO/Desktop/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9/MAHGRABY/backend/src/server.js:12:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1984:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 5000
+}
+
+Node.js v24.14.1

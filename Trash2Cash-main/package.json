@@ -1,0 +1,16 @@
+{
+  "name": "trash2cash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trash2Cash full-stack recycling platform with React, Express, and SQL Server.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm run start --prefix backend",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+
